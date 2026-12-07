@@ -8,7 +8,7 @@ dates: 'May - Jul. 2024 (original), Dec. 2026 (redesign)'
 role: Designer & Developer
 stack: 'HTML, CSS, JavaScript, GSAP (Flip, CustomEase), WebGL, View Transitions, GitHub, Vercel'
 tools: 'Figma, Adobe Creative Suite, Visual Studio Code'
-video: '/assets/projects/summitfolk/summitfolk-web.mp4'
+video: 'https://res.cloudinary.com/drms0y8jz/video/upload/f_auto,q_auto/v1796622444/summitfolk_by43ly.mp4'
 image: '/assets/projects/summitfolk/icon-flat.webp'
 link: 'https://summitfolk.vercel.app/'
 linkLabel: Visit the website
